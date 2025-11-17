@@ -1,5 +1,6 @@
-Lead Vocals: Stevie Nicks
+Lead Vocals: Stevie Chicks
 Lead Guitar: Mike Campbell
 Bass: John McVie
 Drums: Mick Fleetwood
 Keyboard: Christine McVie
+This is today commit and push into the git hub
